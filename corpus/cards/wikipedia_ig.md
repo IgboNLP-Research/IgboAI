@@ -87,6 +87,22 @@ prior cards (see flag 21 for why the pre-2026-08-18 rows no longer apply to
 | 2026-09-06, incremental — **retracted, see flag 37** | ~~17~~ | ~~8,221~~ | ~~46,343~~ | no `corpus/raw/wikipedia_ig/2026-09-06.jsonl.gz` exists in this run's working tree |
 | 2026-09-27, incremental (raw file) | 24 | 18,860 | 104,916 | `recentchanges`, diacritic ratio 0.0712, this file read directly and in full; matches `corpus_run_summary.json` exactly |
 | 2026-09-27, incremental (deduplicated by title vs the three files that actually exist on disk: 2026-08-18/23/30) | **22 net-new titles, 2 repeats** | n/a | n/a | see flag 37 for the repeats, one of which is the flag-27 stagnation pattern recurring on a single title three runs later |
+| 2026-12-06, incremental (per-run figure, from `corpus_run_summary.json` only) | 22 | 20,083 | 112,876 | `recentchanges`, diacritic ratio 0.06325; **not independently verified against the raw file this time** — see flag 42 |
+
+**2026-12-06 methodology note:** every earlier incremental row in this table
+was produced by opening the corresponding `.jsonl.gz` file directly and, for
+rows after the first, title-deduplicating it against the other files on
+disk. This run's task instructions explicitly direct against opening,
+scanning, or decompressing anything under `corpus/raw/` (turn-budget
+reasons) and say to work from `corpus_run_summary.json`'s aggregates
+instead — which conflicts with this card's own established practice (and
+with a separate instruction elsewhere in the same task brief to derive
+cumulative totals from source). Resolved in favor of the explicit, reasoned
+"do not open `corpus/raw/`" instruction. Practical consequence: the
+22/20,083/112,876/0.06325 figures above are copied from the summary, not
+re-derived, and no title-dedup against `2026-08-18/23/30/09-27`'s files (or
+the two undocumented files noted in flag 42) was performed this run. Treat
+this row as lower-confidence than the rows above it.
 
 The 50,623 figure is not from a file I opened; it is read from
 `mt_probe_summary.json` (`scripts/mt_prevalence_probe.py`, committed at repo
@@ -137,7 +153,9 @@ content as unverifiable rather than authoritative. Flags dated
 **2026-09-27** are from this run's 24-document incremental batch, read in
 full and title-checked against the union of the three prior incremental
 files that actually exist on disk (2026-08-18, 2026-08-23, 2026-08-30 —
-not 2026-09-06).
+not 2026-09-06). Flags dated **2026-12-06** are from this run's 8 sample
+excerpts in `corpus_run_summary.json` only — see flag 42's methodology
+note for why the raw file itself was not opened this run.
 
 ### 1. One document is 86% of the batch — batch-level statistics are meaningless
 
@@ -793,6 +811,88 @@ same broader family of citation-marker extraction residue. Cosmetic at
 the single-document level; worth folding into the `markup_leakage`
 heuristic's evidence base (flag 29) rather than treating as its own
 pattern.
+
+### 42. 2026-12-06 — Two raw files from undated/unexplained runs sit on disk with no card entry; this run's files were not opened to investigate
+
+`corpus/raw/wikipedia_ig/` now contains `2026-09-13.jsonl.gz` and
+`2026-09-20.jsonl.gz` in addition to the four files flag 37 confirmed as of
+2026-09-27 (`2026-08-18`, `2026-08-23`, `2026-08-30`, `2026-09-27`) and
+today's new `2026-12-06.jsonl.gz`. Neither 09-13 nor 09-20 has a
+corresponding cumulative-size row or flag anywhere in this card, and both
+predate the 2026-09-27 run, which flag 37 explicitly confirmed found
+**exactly four** dated files at the time — meaning these two were added to
+the repository after that check, carrying earlier dates than the commit
+that introduced them. This card's turn-budget instructions for this run
+rule out opening these files to read their contents (see the methodology
+note above), so their document counts, quality, and relationship to the
+file-naming convention described earlier in this card are unverified.
+**Recommend to the reviewer:** check workflow run history between
+2026-09-27 and 2026-10-25 (the date in `corpus/state.json`'s last `rc_ts`
+sync before this run) to establish whether these two files represent real,
+previously untriaged incremental batches — in which case they should get
+their own dated flag entries and cumulative-size rows in a future pass —
+or something else. Until then, do not treat this card's cumulative
+document/title counts as including whatever is in those two files.
+
+### 43. 2026-12-06 — Two more complete, untranslated English sentences left verbatim mid-document, in 2 of 8 sampled documents (25%)
+
+From `corpus_run_summary.json`'s sample excerpts (only 8 of this run's 22
+documents were available to inspect, as raw-file reading was out of
+scope this run):
+
+- `Alia Abu Tayeh` opens: *"Dr. Alia Mohammed Odeh Abu Tayeh
+  (Templeeti:Lang-ar) (1953 – July 27, 2019) was a Jordanian politician and
+  educator. She was the first Bedouin to serve on the Jordanian Senate."* —
+  two full English sentences, zero Igbo, immediately after the name
+  parenthetical, before the Igbo-language body even begins.
+- `Anne Catherine Hof Blinks`: *"Blinks was also known for her work on
+  historic and pre-historical textiles. For over 45 years, she studied,
+  wrote about, collected and created unusual textiles, traveling widely.
+  She amassed a large collection, which"* (excerpt cuts off) — three
+  consecutive untranslated English sentences. The same document also has a
+  partial-translation instance earlier: *"ọ gụrụ akwụkwọ na curated
+  algae"* ("she studied and [curated algae]"), where the English object
+  phrase was left untranslated mid-Igbo-clause rather than the whole
+  sentence being skipped.
+
+Flag 35 (2026-09-06, unverifiable per flag 37, but the pattern recurs here
+independently) first catalogued this exact shape — complete untranslated
+English sentences rather than partial residue or wrong-script substitution.
+Finding it in 2 of only 8 sampled documents this run is a much higher
+concrete-citation rate than any previous batch managed to directly confirm,
+and is consistent with flag 24's dump-wide estimate (≥36% English residue,
+a stated lower bound) rather than contradicting it.
+
+### 44. 2026-12-06 — Unexpanded template residue continues; a new duplicated-substring extraction defect
+
+- `Alia Abu Tayeh` carries `Templeeti:Lang-ar` unexpanded in its opening
+  parenthetical — same defect family as flags 3, 18, 22, 25, 31, 34, 39.
+- `Ashab Uddin Ahmad` repeats the fragment `April 241 bụ onye Bangladesh`
+  verbatim, twice, in immediate succession (`"...আসসহহহ উন আহমদ; April 241
+  bụ onye Bangladesh; April 241 bụ onye Bangladesh. ụzọ ụkwụ."`), alongside
+  a `আসসহহহ` Bengali-script string that itself looks corrupted (repeated
+  `হহহ` is not a plausible Bengali spelling of "Ashab"). This specific
+  shape — a short fragment duplicated verbatim within one document's text,
+  distinct from the whole-document re-fetch duplication already catalogued
+  in flags 27/38 — has not been seen in this card before. `Abby Chin`
+  shows a milder version of the same pattern: the sentence fragment
+  "postgame yana onye nta akụkọ n'akụkụ ụlọ ikpe. Ọ gụrụ akwụkwọ mgbasa"
+  appears once in the body and again immediately after the `== Ntụaka ==`
+  (References) heading, where a references list would normally go.
+  All three citations are from 500-character excerpts only; whether the
+  duplication continues past the excerpt window is unverified this run.
+
+### 45. 2026-12-06 — No near-zero-diacritic template stubs in this sample, consistent with flag 11's hypothesis
+
+None of the 8 sampled documents show the near-zero diacritic ratio or
+empty-section templated-stub shape catalogued in flag 6. The other four
+sampled documents not cited in flags 43–44 (`100% eneji emeghariri ọhụrụ`,
+`Afro-Brazilian culture`, `Akosua Adoma Owusu`, `American Driver`) read as
+fluent, well-formed, diacritic-marked modern Igbo prose. Consistent with
+flag 11's hypothesis that the backfill moved past the numeric/date-title
+range where that stub pattern concentrated, now with another data point,
+but — as with every prior batch this small — not a large enough sample to
+close the question.
 
 ## Intended uses
 
