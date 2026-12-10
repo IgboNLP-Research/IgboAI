@@ -41,6 +41,15 @@ previous file.
 | 2026-08-23 | 286 | 8 |
 | 2026-08-30 | 290 | 4 |
 | 2026-09-27 | 291 | 1 |
+| 2026-12-06 | 312 | 21 |
+
+**2026-12-06:** verified by diffing dataset ids between this run's
+`corpus/catalog/hf_datasets.json` and the prior commit's: 291 → 312, **zero
+ids removed**, 21 ids added, matching `new_since_last_run` exactly. (A
+naive `git diff` on the file looks much larger than a 21-dataset change
+because, as the 2026-08-18 note below already explains, every entry's
+`downloads`/`last_modified` fields refresh and the sort order shifts each
+run — the id-set diff, not the byte diff, is what to trust.)
 
 **2026-09-27 correction: the previous "2026-09-06" row (292, +2) does not
 match `corpus/catalog/hf_datasets.json`.** This run's summary reports
@@ -199,6 +208,84 @@ surfaces it again.
   entry does not indicate sample count or hours of audio, so scale is
   unknown until someone opens the dataset card directly.
 
+## 2026-12-06 — 21 new datasets
+
+- **`HausaNLP/afrisenti-lid-data`** — CC-BY-NC-SA-4.0, language-ID data for
+  AfriSenti, tagged `ibo` directly alongside `hau`, `yor`, `pcm` and others.
+  Directly relevant to Igbo sentiment work (one of this project's core
+  tasks) and useful as LID training/eval data ahead of any sentiment
+  pipeline. Non-commercial license.
+- **`HYUKI5/masakhane__masakhanews`** — AFL-3.0, tagged `ig` directly. By
+  id and license this looks like a straight community mirror of
+  `masakhane/masakhanews`, which is already catalogued (see the
+  2026-08-15 notable-datasets list above) and remains in
+  `corpus/catalog/hf_datasets.json` under its original id — this run added
+  the mirror without removing the original. **Verify the mirror's content
+  matches the original before treating it as an independent resource**;
+  mirrors of Hub datasets can silently drift or be partial re-uploads.
+- **`michsethowusu/igbo-chichewa_sentence-pairs`,
+  `michsethowusu/igbo-ganda_sentence-pairs`** — two more entries in the
+  `michsethowusu/*_sentence-pairs` family already flagged in this card
+  (2026-08-23 section): `UNKNOWN` license, plausible bitext, unverified
+  alignment quality. **Verify before use**, same caution as the rest of
+  the family.
+- **`ffatty/plaintext-wikipedia-full-nigerian-pidgin`** — CC-BY-SA-3.0, a
+  full Nigerian Pidgin Wikipedia dump pre-extracted to plaintext. Not
+  Igbo, but directly comparable in method to this project's own
+  `wikipedia_ig` dump ingest (see `wikipedia_ig.md`) — worth a look at how
+  its extraction handled the same markup-leakage and template-residue
+  problems this project's pipeline has not fully solved, independent of
+  whether the Pidgin text itself is ever used.
+- **`Britzzy/nigerian-pidgin-evaluation`,
+  `Seniorprfect/nigerian-pidgin-blindspot-eval` (UNKNOWN),
+  `Ekobwoy/nigerian-pidgin-biology-evaluation` (UNKNOWN),
+  `ALIPHATIC/nigerian-pidgin-blindspot` (UNKNOWN)** — four small Nigerian
+  Pidgin evaluation sets (one domain-specific, to biology). In scope under
+  this project's Nigerian-language relevance policy; evaluation
+  methodology for a sister Nigerian language is also a plausible template
+  for an eventual Igbo eval set. Three of the four need license
+  verification.
+- **`Aletheia-ng/TinyStories_yoruba`** — `UNKNOWN` license. A Yoruba
+  TinyStories translation, the same shape as the already-catalogued
+  `ccibeekeoc42/TinyStories_igbo` (2026-08-15 notable-datasets list) —
+  same MT-provenance caution applies (likely machine-translated from the
+  English original) if this or its Igbo sibling is ever used for
+  generative fine-tuning.
+- **`labari-voice/nigerian-pidgin-speech`** (license `other`),
+  **`EYEDOL/naija-voices-hausa-split_0-0`, `EYEDOL/naija-voices-hausa-
+  split_0-1`** (both `UNKNOWN`) — Nigerian Pidgin and Hausa speech data
+  respectively; the two EYEDOL entries are shards of what is evidently one
+  dataset. Relevant to this project's ASR/TTS task line by nearby-language
+  example even before any Igbo-specific speech data appears. All three
+  need license verification.
+- **`African-Languages-Lab/fon-asr`, `African-Languages-Lab/gun-asr`,
+  `African-Languages-Lab/baoule-asr`** — CC-BY-4.0 ASR sets for Fon, Gun
+  (both Gbe languages, Benin/Togo) and Baoulé (Côte d'Ivoire, Kwa family).
+  None are Nigerian or Igbo, but all three are low-resource West African
+  languages with some tonal structure, which is exactly the kind of
+  methodologically-transferable ASR work this project's relevance policy
+  calls in scope — worth reading the data-collection method even if the
+  audio itself is never used.
+- **`ketanmore/LLaVA-Instruct-150K-13-African-Languages`** — CC-BY-NC-4.0,
+  a multimodal (vision-language) instruction-tuning set spanning 13
+  African languages including `ha` and `pcm` (no `ig`). In scope via the
+  Nigerian-language languages present; the multimodal-instruction
+  construction method could in principle transfer to an Igbo equivalent,
+  though no Igbo data exists in this particular release.
+- **`African-Languages-Lab/fgeval-main-2026-11`** (license `other`,
+  multilingual) and **`African-Languages-Lab/all-lab-speech-raw-v2`**
+  (`UNKNOWN`, no `languages` populated) — both too generically described
+  to tell whether Igbo or any Nigerian language is actually covered.
+  **Verify scope and license before use.**
+- **`Africanvoice/yoruba_african_voices`** — `UNKNOWN` license, no
+  `languages` field populated, but Yoruba speech by name. In scope under
+  the Nigerian-language policy; **verify before use.**
+- **`michsethowusu/hausa-tumbuka_sentence-pairs`** — `UNKNOWN`, Hausa
+  paired with Tumbuka (not Igbo). Same uploader family as the two
+  Igbo-paired entries above; listed here only because it matched a search
+  term, per this card's standing practice of noting near-miss family
+  members.
+
 ## Known limitations and quality flags
 
 ### 1. 2026-08-07 — all seven Hub queries failed; catalog written as `[]`
@@ -246,14 +333,12 @@ when any term failed; surface a `failed_terms` list in the run summary.
 ### 3. Metadata-quality caveats that will apply once the fetch works
 
 - `license` is read from `cardData.license` with a fallback, defaulting to
-  the literal string `UNKNOWN`. Absent ≠ permissive. **As of 2026-09-27,
-  163 of the 291 catalogued datasets (56.0%) carry `UNKNOWN`** — counted
-  directly from `corpus/catalog/hf_datasets.json` (the prior "164/292,
-  56.2%, 2026-09-06" figure is retracted along with the rest of that run,
-  see above; the last verified figure before this run was 163/290, 56.2%,
-  on 2026-08-30) — so this remains the majority case, not an edge case; do
-  not filter or sort on license without first routing `UNKNOWN` entries to
-  manual review.
+  the literal string `UNKNOWN`. Absent ≠ permissive. **As of 2026-12-06,
+  174 of the 312 catalogued datasets (55.8%) carry `UNKNOWN`** — counted
+  directly from `corpus/catalog/hf_datasets.json` (previous verified
+  figure: 163/291, 56.0%, on 2026-09-27) — so this remains the majority
+  case, not an edge case; do not filter or sort on license without first
+  routing `UNKNOWN` entries to manual review.
 - `languages` comes from self-declared card metadata and is often missing or
   wrong on African-language datasets; do not filter on it alone.
 - `search` matches names and descriptions, so `naija` and `african languages`

@@ -68,11 +68,39 @@ live feed if it recurs or lengthens.
 | 2026-08-18 | 2 | 17 |
 | 2026-08-23 | 0 | 17 |
 | 2026-08-30 | 6 | 23 |
-| 2026-09-27 | 8 | 31 |
+| 2026-09-13 (undocumented until 2026-12-06, see correction below) | 8 | 31 |
+| 2026-09-20 (undocumented until 2026-12-06, see correction below) | 8 | 39 |
+| 2026-09-27 (count corrected 2026-12-06) | 8 → **7** | 31 → **46** |
+| 2026-12-06 | 13 | **59** |
 
 Cumulative figure derived directly by counting and grouping lines in
-`corpus/manifests/bbc_igbo.jsonl` by `recorded` date (31 total, 8 of them
-`recorded: "2026-09-27"`), not accumulated from the prior card.
+`corpus/manifests/bbc_igbo.jsonl` by `recorded` date (59 total), not
+accumulated from the prior card.
+
+**2026-12-06 correction, two parts:**
+
+1. **Two entirely undocumented batches exist in the manifest.** Grouping
+   by `recorded` date finds 8 lines dated `2026-09-13` (`published`
+   2026-09-04 through 2026-09-13) and 8 lines dated `2026-09-20`
+   (`published` 2026-09-15 through 2026-09-19), neither of which has ever
+   had a row in this table or a mention in this card. Both ranges are
+   contiguous or near-contiguous with their neighbours (2026-08-30's batch
+   tops out 2026-08-29; 2026-09-27's batch starts 2026-09-23), consistent
+   with real runs that simply never got a card update, not fabricated
+   data. This parallels a matching gap found in `wikipedia_ig.md` this same
+   run (flag 42 there): two raw files dated 2026-09-13 and 2026-09-20 sit
+   undocumented in `corpus/raw/wikipedia_ig/` too. Both sources point to
+   the same conclusion: **the card-writing step was skipped for whatever
+   ran between 2026-08-30 and 2026-09-27**, not that those runs failed to
+   fetch data.
+2. **The 2026-09-27 row was also wrong on its own terms.** The manifest
+   has exactly **7** lines with `recorded: "2026-09-27"`, not 8. The 7
+   lines' `published` range (2026-09-23 15:12 through 2026-09-27 07:24)
+   matches what the previous card text described, so this looks like a
+   simple off-by-one count error in the prior card, not a missing or extra
+   record. Old cumulative value (as of 2026-09-27): 31. New value: **46**
+   — the direct count of lines with `recorded` on or before 2026-09-27
+   (11+3+1+2+0+6+8+8+7), not a hand-sum of the old table's rows.
 
 **2026-09-27 correction: the "2026-09-06" row this table previously
 showed (5 new, cumulative 28) does not exist in the manifest.** Grouping
@@ -143,6 +171,25 @@ and 2026-09-27 — a 28-day span between runs would itself explain a gap
 this size even with a healthy feed window, independent of the window-size
 question.
 
+**2026-12-06 gap check: a ~62-day silent gap, more than double the previous
+largest.** This run's 13 new items span `published` 2026-11-28 05:46
+through 2026-12-05 14:26 (excluding one item with no `published` value —
+see the known-limitations note below). The previous latest recorded
+`published` date, from the 2026-09-27 batch, is 2026-09-27 07:24. That
+leaves **2026-09-27 through 2026-11-28, roughly 62 days**, with nothing
+recorded — more than double the 25-day gap flag (2026-09-27) called "the
+largest yet recorded." An RSS feed's sliding window (typically ~10–20
+items) cannot possibly cover a 62-day span, so this coverage loss is
+certainly permanent, not a "check next run" observation. **Recommend to
+the reviewer:** this is now the second time this card has to report a
+gap of multiple weeks (the first being 2026-08-29 through 2026-09-23); per
+the correction above, intervening runs on 2026-09-13 and 2026-09-20 did
+exist and did not have this problem, so the pattern is not "runs stopped
+happening" but "some runs silently miss weeks of the feed's own output,
+independent of whether the ingestion workflow itself ran." Worth checking
+whether the fetcher's own RSS-window handling (not just run cadence) is
+dropping items.
+
 ## Known limitations and quality flags
 
 Flags dated **2026-08-07** unless noted. The topical-skew and register
@@ -179,6 +226,24 @@ are **not reproducible from the manifest alone**, since (see above) no
   working from the manifest alone, without also capturing feed content at
   fetch time, cannot repeat that check — only `url` and `published` are
   available for any such analysis going forward.
+- **2026-12-06 — a new URL shape: a live-blog page with no `published`
+  value, on a different subdomain pattern.** One of this run's 13 new
+  entries is
+  `https://www.bbc.co.uk/igbo/live/cvn0d2jkrj28t?at_medium=RSS&at_campaign=rss`
+  — `bbc.co.uk` rather than every other entry's `bbc.com`, `/igbo/live/`
+  rather than `/igbo/articles/`, and `"published": ""`. Every other one of
+  the 59 entries in this manifest has a non-empty RFC-2822 `published`
+  value. A live-blog page is, by nature, not a single-timestamp article —
+  its content is updated repeatedly after the feed first lists it, which
+  means the "rebuild locally" model this card's license section assumes
+  (fetch the URL once, get a fixed article) does not straightforwardly
+  apply: whoever dereferences this URL later may see materially different
+  content than existed on 2026-12-06. The empty `published` string also
+  breaks any date-sorted gap analysis (handled above by excluding this one
+  item). **Recommend to the reviewer:** decide whether live-blog URLs
+  should be excluded from this manifest, or kept with an explicit flag
+  marking them as non-static, before anyone relies on `published` being
+  always present or on the content behind any URL here being fixed.
 
 ## Intended uses
 
