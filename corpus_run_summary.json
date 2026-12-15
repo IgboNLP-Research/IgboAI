@@ -1,56 +1,56 @@
 {
-  "run_date": "2026-09-27",
+  "run_date": "2026-12-13",
   "mode": "all",
   "wikipedia": {
     "wikipedia_ig": {
-      "output": "corpus/raw/wikipedia_ig/2026-09-27.jsonl.gz",
+      "output": "corpus/raw/wikipedia_ig/2026-12-13.jsonl.gz",
       "titles_listed": 500,
-      "skipped_stub": 476,
+      "skipped_stub": 475,
       "skipped_markup": 0,
-      "documents": 24,
-      "tokens_ws": 18860,
-      "chars": 104916,
-      "diacritic_char_ratio": 0.07121,
+      "documents": 25,
+      "tokens_ws": 20126,
+      "chars": 112187,
+      "diacritic_char_ratio": 0.06651,
       "samples": [
         {
-          "title": "2011 Nhọrọ Senate nke Naijiria na Kaduna Steeti",
-          "url": "https://ig.wikipedia.org/wiki/2011_Nh%E1%BB%8Dr%E1%BB%8D_Senate_nke_Naijiria_na_Kaduna_Steeti",
-          "excerpt": ".Emere ntuli aka ndị Sineti nke afọ 2011 na Kaduna steeti n'abalị itoolu n'ọnwa Eprel, afọ 2011, iji họpụta ndị otu Sineti na Naijiria ga-anọchi anya steeti Kaduna.  Yusuf Datti Baba-Ahmed na-anọchi anya Kaduna North na Mohammed Saleh na-anọchite anya Kaduna Central meriri n'usoro Congress for Progressive Change, ebe Nenadi Usman nọchitere Kaduna South n'ọkwa ndị Peoples Democratic Party.\n."
+          "title": "1978 Iko Mba Afrịka",
+          "url": "https://ig.wikipedia.org/wiki/1978_Iko_Mba_Afr%E1%BB%8Bka",
+          "excerpt": "African Cup of Nations nke afọ 1978 bụ mbipụta nke iri na otu nke Africa Cup of Nations, asọmpi bọọlụ nke Africa (CAF). Ọ bụ Accra na Kumasi, Ghana kwadoro ya. Usoro nke asọmpi ahụ gbanwere site n'afọ 1976: a ka kewara egwuregwu nke otu asatọ n'ìgwè abụọ nke anọ, mana ewepụrụ ọkwa ikpeazụ nke otu iji kwado ọkara ikpeazụ nke a na-eji na asọmpi tupu 1976 (ma e wezụga 1959). Ghana meriri asọmpi nke atọ ya, merie Uganda na ngwụcha 2-0.\nAchụpụrụ Ivory Coast na Mali n'agba nke abụọ nke ntozu: Ivory Coast maka iji onye ọkpụkpọ na-erughị eru, na Mali mgbe ndị nchekwa stadium na ndị uwe ojii wakporo nd"
         },
         {
-          "title": "Akwụkwọ Pickwick (ihe nkiri 1952)",
-          "url": "https://ig.wikipedia.org/wiki/Akw%E1%BB%A5kw%E1%BB%8D_Pickwick_(ihe_nkiri_1952)",
-          "excerpt": "The Pickwick Papers bụ Ihe nkiri ihe nkiri na-atọ ọchị nke akụkọ ihe mere eme nke Britain nke afọ 1952 nke Noel Langley dere ma duzie na James Hayter, James Donald, Nigel Patrick na Joyce Grenfell. Ọ dabeere na akwụkwọ akụkọ Charles Dickens nke 1837 nke otu aha ahụ. Ọ bụ Renown Pictures mere ya bụ ndị wepụtara ihe nkiri Dickens ọzọ Scrooge n'afọ gara aga.\nEmere ihe nkiri ahụ na Nettlefold Studios na Walton-on-Thames. E sere ya na oji na ọcha, Onye nduzi nka Frederick Pusey na ejiji Beatrice Dawson mepụtara ihe nkiri ahụ. Emere ya na Gaumont Cinema na Haymarket na London na 14 Nọvemba 1952.  'a"
+          "title": "Asụsụ Hrusish",
+          "url": "https://ig.wikipedia.org/wiki/As%E1%BB%A5s%E1%BB%A5_Hrusish",
+          "excerpt": "Asụsụ Hrusish ma ọ bụ Ndịda Ọwụwa Anyanwụ Kamengic  nwere ike bụrụ ngalaba Sino-Tibet na Arunachal Pradesh, ugwu ọwụwa anyanwụ India . Ha bụ Hruso (Aka) na Mijiic .  Na Glottolog, Hammarström, et al.  anaghị anabata Hrusish, ma na-ewere myirịta dị n'etiti Hruso na Miji n'ihi okwu mgbazinye ego.\n\n\n== Aha ==\nGeorge van Driem (2014) na Bodt & Lieberherr (2015)  na-eji aha Hrusish, ebe Anderson (2014)  na-ahọrọ Southeast Kamengic .\n\n\n== Okwu atụnyere ==\nTebụlụ nkọwa okwu ndị a na-esote nke ihe okwu Hrusish (Bangru, Miji, and Hruso ) sitere na Anderson (2014), yana mgbakwunye Bangru data sitere na "
         },
         {
-          "title": "Asha Khemka",
-          "url": "https://ig.wikipedia.org/wiki/Asha_Khemka",
-          "excerpt": "Dame Asha Khemka DBE DL (amụrụ n'ọnwa Ọktoba n'afọ 1951,  na Sitamarhi, Bihar)   bụ onye bụbu onye nkuzi nke gbara arụkwaghịm dị ka onye isi na onye isi oche na West Nottinghamshire College na ngwụcha afọ 2018 mgbe kọleji ahụ nwere nsogbu ego.    Ọ sonyeere kọleji na 2006, nọchiri Di McEvoy-Robinson. Tupu ọ gbaa arụkwaghịm n'ọnwa Ọktoba afọ 2018 ọ bụ otu n'ime ndị a na-akwụ ụgwọ kachasị elu na ngalaba ahụ. \n\n\n== Nsọpụrụ ==\nE nyere Khemka ihe nrite OBE (Order of the British Empire) dị ka akụkụ nke 2009 New Year Honours, nke Elizabeth nke Abụọ, mgbe ahụ The Queen, gosipụtara na Buckingham Palace"
+          "title": "Diocese Anglịkan nke Aba",
+          "url": "https://ig.wikipedia.org/wiki/Diocese_Angl%E1%BB%8Bkan_nke_Aba",
+          "excerpt": "dioceses Anglịkan nke Aba  bụ otu n'ime dayọsis itoolu dị n'ime Province Anglican nke Aba, nke bụkwa otu n'ime province iri na anọ dị n'ime Chọọchị nke Naịjirịa.  Bishọp nke ugbu a bụ Right Rev. Christian Ugwuzor . \n\n\n== Akụkọ ihe mere eme ==\nDiosis nke Aba sitere n'ime 'Archdeaconry' nke Aba, nke gụnyere mpaghara Aba (Ngwa), Umuahia na Ukwa; e buliri ya ka ọ bụrụ diosis n'afọ 1972.  Emere ya na 9 Jenụwarị 1972, na Hubert Alafuro Ibibama Afonya dị ka bishọp ọsụ ụzọ ya. \nAugustine Onyeyirichukwu Iwuagwu, Ugochukwu Uwaoma Ezuoke na Christian Ugwuzor anọwo na-eje ozi dị ka ndị bishọp nke diocese,"
         },
         {
-          "title": "Brian Murray (onye na-eme ihe nkiri)",
-          "url": "https://ig.wikipedia.org/wiki/Brian_Murray_(onye_na-eme_ihe_nkiri)",
-          "excerpt": "Brian Murray (onye a  Bell; ubochi iri Septemba otu puku narị itoolu iri atọ na asaa ruo ụbọchị iri abụo Ọgọst afọ puku abuo na iri na asatọ)  bụ onye na-eme ihe nkiri na onye nduzi ihe nkiri nke Ndịda Afrika nke a nabatara na Aulo ọmụma ebe nkiri Amerika na afọ puku abụọ na anọ .  \n\n\n== Akụkọ ndụ ==\nA mụrụ Murray dị ka Brian Bell na Johannesburg, nwa Mary Dickson (née Murray) na Alfred Bell, onye na-egwu golf.\n\n\n== Ọrụ ==\nMurray mere nke mbụ ya na Broadway na egwuregwu ihe nile n'oge dị mma na afo otu puku narị itoolu iri isii na ise N'afọ otu puku narị itoolu iri isii na isii, ọ pụtara dị ka"
+          "title": "Ganiyu Olatunji Olatunde",
+          "url": "https://ig.wikipedia.org/wiki/Ganiyu_Olatunji_Olatunde",
+          "excerpt": "Ganiyu Olatunji Olatunde bụ osote chancellor nke Olabisi Onabanjo University, Ago Iwoye Ogun State.  Ọchịchị ya malitère na Mee 2017 wee gwụ na Ọktoba, 2022. Prọfesọ Agboola Ayodeji Johnson nọchiri Prọfesor Ganiyu Olatunji Olatunde dị ka chancellor ọhụrụ nkè Mahadum Olabisi Onabanjo.\n\n\n== Mbido ndụ na agụmakwụkwọ ==\nA mụrụ Ganiyu Olatunde Olatunji na 1956 na Ikenne, Ogun State . O nwetara nzere bachelọ nke sayensị na zoology ma gụsịrị akwụkwọ na Second Class Upper Division na Mahadum Lagos (UNILAG).  nwekwara nzere masta na Agricultural Biology na nzere doctorate na Agriculture, ma sitere ná M"
         },
         {
-          "title": "Conjestina Achieng",
-          "url": "https://ig.wikipedia.org/wiki/Conjestina_Achieng",
-          "excerpt": "Conjestina Achieng (amụrụ na 20 Ọktoba 1977 n'obodo Umiru, Yala division, Siaya District. Conjestina bụ nwa nke ise a mụrụ n'ezinụlọ dị mmadụ iri. Nna ya Clement Adalo bụ onye ọrụ ahụike lara ezumike nká na nne ya bụ Gertrude Auma. Nwanne ya nwoke nke okenye, Joseph Kusimba bụbu onye na-akụ ọkpọ nke na-elekọta klọb ịkụ ọkpọ na Mathare, Nairobi.Ọ bụ nwanyị Kenya na-akụ ọkpọ nke a na-akpọ \"Hands of Stone\" ma bụrụ onye nke ise n'ụwa. Ọ ghọrọ nwanyị Afrịka mbụ nwere aha mba ụwa mgbe ọ meriri Ugandan Fiona Tugume iji nweta aha WIBF Middleweight. Ọ nwetakwara mmeri n'ọnọdụ esemokwu na WBC nke oge ah"
+          "title": "Kenneth Igboke",
+          "url": "https://ig.wikipedia.org/wiki/Kenneth_Igboke",
+          "excerpt": "Kenneth Obinna Igboke (amụrụ na 27 Julaị 2005)  bụ onye Naijiria na-agba bọọlụ nke na-agba ọsọ dị ka onye na-agbachitere Rangers International F.C. na Nigeria Premier Football League . \n\n\n== Oge ọ malitere ==\nIgboke si Nsukka dị na Enugu. Ndị nkuzi nke otu ndị na-azụ ahịa Rangers International hụrụ ya mgbe ọ na-agba bọọlụ n'okporo ámá nke Nsukka, Enugu State, tupu ọ gafere usoro ntorobịa nke klọb ahụ.\n\n\n== Ọrụ klọb ==\n\n\n=== Ndị Ranger International ===\nIgboke malitere ọrụ ya dị elu na Rangers International F.C., na-abanye n'ime otu mbụ n'oge oge NPFL 2022-23 \n\n\n== Ọrụ mba ụwa ==\nNa Mee 2024, I"
         },
         {
-          "title": "Eco Creatures: Save the Forest",
-          "url": "https://ig.wikipedia.org/wiki/Eco_Creatures:_Save_the_Forest",
-          "excerpt": "Eco Creatures: Save the Forest, nke a maara dị ka Ecolis na Japan nakwa dị ka E Colis: Save the forest na Europe, bụ egwuregwu vidio na-eme n'oge maka Nintendo DS video game console. Ọ bụ LightWeight na Headlock Corporation mepụtara ya ma wepụta ya na Japan na August 23, 2007 site na Interchannel; na North America na March 4, 2008 site na Majesco Entertainment; na Europe na June 13, 2008 site na Rising Star Games. Eco Creatures bụ nke World Wide Fund for Nature na-akwado.\n\n\n== Nkọwa ==\nNdị bi n’Osisi Mana biri n’udo na nkwekọ ruo ọtụtụ afọ mgbe Alaeze ahụ dị nso malitere ibibi osisi iji gbasaa"
+          "title": "Morénike Giwa Onaiwu",
+          "url": "https://ig.wikipedia.org/wiki/Mor%C3%A9nike_Giwa_Onaiwu",
+          "excerpt": "Morénike Giwa Onaiwu bụ onye nkuzi  si mba Amerịka, onye odee, na onye na-akwado nyocha orịa autism Nje HIV .  N'akụkụ E. Ashkenazy na Lydia Brown, Onaiwu bụ onye nchịkọta akụkọ nke All the Weight of Our Dreams, akwụkwọ nka na ederede kpamkpam site n'aka ndị autistic nke agba bipụtara site na ótù Autism Women's Network na ọnwa Juun afo 2017. \n\n\n== Akụkọ ndụ ==\n\n\n=== Ndụ onwe onye ===\nA mụrụ Giwa Onaiwu na obodo United States n'aka ndị nne na nna si obodo Naịjịrịa na obodo Cape Verde, ebe ọtụtụ ndị ikwu ya ka bi. Ọ na-ekwu na a na-akọwahie ihe mgbaàmà mbụ nke autism dị ka àgwà nke \"onye ojii [."
         },
         {
-          "title": "Fifi Cooper",
-          "url": "https://ig.wikipedia.org/wiki/Fifi_Cooper",
-          "excerpt": "Refilwe Boingotlo Moeketsi (amụrụ n'abalị̀ iri abụọ na anọ nke ọ̀nwa Ọktoba afo 1991), nke a maara dịka Fifi Cooper bụ onye na-edekọ egwu na South Africa. Fifi Cooper malitere ọrụ egwu ya dị ka onye na-agụ egwu R&B tupu mgbasasi egwu ya ahụ ya ka ọ wepụtara egwu rap ya \"Chechela Morago\" n'afọ 2010. N'afọ 2015, o wepụtara abọm studio mbụ ya nke nwetara ihe nrite 20FIFI .\n\n\n== Mbido ndụ na agụmakwụkwọ ==\nFifi Cooper bụ nwa ikpeazụ n'ime ụmụ atọ. Ọ gụrụ akwụkwọ n'oge ọ bụ nwata na Montshiwa, Mahikeng, South Africa, ebe o jikwa mgbalị ya na-ịbụ abụ na ịgba egwú mee ihe. Ọ gụsịrị akwụkwọ sekọndrị y"
+          "title": "Papa Wemba",
+          "url": "https://ig.wikipedia.org/wiki/Papa_Wemba",
+          "excerpt": "{\nJules Shungu Wembadio Pene Kikumba (14 Juun 1949 ̊ ruo 24 April 2016), nke a maara dịka Papa Wemba (mkpọpụta nke French: ), bụ onye na-agụ egwu na onye na-eti egwu nke Congo nke na-akpọ rumba, soukous, na ndombolo. A na-akpọ ya \"Eze nke Rumba Rock\", ọ bụ otu n'ime ndị egwu kachasị ewu ewu n'oge ya n'Africa ma rụọ ọrụ dị mkpa na egwu ụwa. Ọ bụkwa ihe ngosi ejiji nke mere ka ọdịdị Sape na ụdị ya bụrụ ihe a ma ama site n'òtù egwu ya Viva la Musica, onye ya na ya na-eme ihe nkiri n'ụwa niile.\n\n\n== Akụkọ egwu ==\nỤzọ Papa Wemba si bụrụ onye a ma ama malitere mgbe ọ sonyeere otu egwu Zaiko Langa La"
         },
         {
-          "title": "Hilda Tadria",
-          "url": "https://ig.wikipedia.org/wiki/Hilda_Tadria",
-          "excerpt": "Hilda M. Tadria bụ onye na-ahụ maka ihe ndị ruuru ụmụ nwanyị na Uganda, ọkachamara na mmepe mmekọrịta mmadụ na ibe ya, na onye isi nchịkwa nke Mentoring and Empowerment Programme for Young Women in Uganda (MEMPROW). Ọ na-adụ ndị NGO ọdụ n'ụwa niile gbasara okike, njikwa ụlọ ọrụ na mmepe mmekọrịta mmadụ na ibe ya, ọ bụkwa osote prọfesọ na Mahadum Makerere.\n\n\n== Oge ọ malitere ==\nTadria nwere nzere bachelọ na Sociology site na Mahadum Makerere, nzere mastas na Social Anthropology site na Newnham College, Cambridge, England, yana nzere PhD na Social Anthropology site na Mahadum Minnesota, US..\n\n\n"
+          "title": "Sharon Cherop",
+          "url": "https://ig.wikipedia.org/wiki/Sharon_Cherop",
+          "excerpt": "Sharon Jemutai Cherop (amuru 16 Maachị 1984) bu onye agba oso ogologo Kenya nke puru iche na marathon. Ọ meriri ihe nrite ọla mgbe ọ dị afọ iri na isii na 5000 mita na World Junior Championship. Ọ bụ onye meriri ihe nrite ọla na marathon na asọmpi egwuregwu ụwa nke 2011 wee merie Marathon Boston na 2012.\nMgbe o nwetasịrị ihe nrite nke obere, ọ bụghị ruo n'afọ 2010 ka ọ nwere ọmarịcha ọkwa ọkwa. O mere marathon mpụta mbụ ya na Marathon Twin Cities (na-abịa nke atọ) wee merie marathon mbụ ya na 2010, nke mbụ na Marathon Hamburg wee mesịa na Toronto Waterfront Marathon, nke o meriri na 2:22:42 ma"
         }
       ],
       "backfill_done": true
@@ -58,15 +58,212 @@
   },
   "hf_catalog": {
     "output": "corpus/catalog/hf_datasets.json",
-    "total": 291,
+    "total": 314,
     "failed_terms": [],
     "new_since_last_run": [
       {
-        "id": "9jatesters/9javoice-igbo",
-        "url": "https://huggingface.co/datasets/9jatesters/9javoice-igbo",
+        "id": "African-Languages-Lab/fgeval-main-2026-11",
+        "url": "https://huggingface.co/datasets/African-Languages-Lab/fgeval-main-2026-11",
+        "license": "other",
+        "languages": [
+          "multilingual"
+        ]
+      },
+      {
+        "id": "Africanvoice/yoruba_african_voices",
+        "url": "https://huggingface.co/datasets/Africanvoice/yoruba_african_voices",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "African-Languages-Lab/all-lab-speech-raw-v2",
+        "url": "https://huggingface.co/datasets/African-Languages-Lab/all-lab-speech-raw-v2",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "ketanmore/LLaVA-Instruct-150K-13-African-Languages",
+        "url": "https://huggingface.co/datasets/ketanmore/LLaVA-Instruct-150K-13-African-Languages",
         "license": "cc-by-nc-4.0",
         "languages": [
-          "ig"
+          "am",
+          "ha",
+          "ln",
+          "st",
+          "zu",
+          "ny",
+          "kam",
+          "ary",
+          "sw",
+          "arz",
+          "kg",
+          "pcm",
+          "umb"
+        ]
+      },
+      {
+        "id": "HYUKI5/masakhane__masakhanews",
+        "url": "https://huggingface.co/datasets/HYUKI5/masakhane__masakhanews",
+        "license": [
+          "afl-3.0"
+        ],
+        "languages": [
+          "am",
+          "en",
+          "fr",
+          "ha",
+          "ig",
+          "ln",
+          "lg",
+          "om",
+          "pcm",
+          "rn",
+          "sn",
+          "so",
+          "sw",
+          "ti",
+          "xh",
+          "yo"
+        ]
+      },
+      {
+        "id": "ffatty/plaintext-wikipedia-full-nigerian-pidgin",
+        "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-nigerian-pidgin",
+        "license": "cc-by-sa-4.0",
+        "languages": [
+          "pcm"
+        ]
+      },
+      {
+        "id": "HausaNLP/afrisenti-lid-data",
+        "url": "https://huggingface.co/datasets/HausaNLP/afrisenti-lid-data",
+        "license": "cc-by-nc-sa-4.0",
+        "languages": [
+          "amh",
+          "arq",
+          "ary",
+          "hau",
+          "ibo",
+          "kin",
+          "pcm",
+          "por",
+          "swa",
+          "tso",
+          "twi",
+          "yor"
+        ]
+      },
+      {
+        "id": "SamuelAyobami/owo-yoruba-corpus",
+        "url": "https://huggingface.co/datasets/SamuelAyobami/owo-yoruba-corpus",
+        "license": "other",
+        "languages": [
+          "yo"
+        ]
+      },
+      {
+        "id": "African-Languages-Lab/fon-asr",
+        "url": "https://huggingface.co/datasets/African-Languages-Lab/fon-asr",
+        "license": "cc-by-4.0",
+        "languages": [
+          "fon"
+        ]
+      },
+      {
+        "id": "African-Languages-Lab/baoule-asr",
+        "url": "https://huggingface.co/datasets/African-Languages-Lab/baoule-asr",
+        "license": "cc-by-4.0",
+        "languages": [
+          "bci"
+        ]
+      },
+      {
+        "id": "labari-voice/nigerian-pidgin-speech",
+        "url": "https://huggingface.co/datasets/labari-voice/nigerian-pidgin-speech",
+        "license": "other",
+        "languages": [
+          "pcm"
+        ]
+      },
+      {
+        "id": "African-Languages-Lab/gun-asr",
+        "url": "https://huggingface.co/datasets/African-Languages-Lab/gun-asr",
+        "license": "cc-by-4.0",
+        "languages": [
+          "guw"
+        ]
+      },
+      {
+        "id": "EYEDOL/naija-voices-hausa-split_0-0",
+        "url": "https://huggingface.co/datasets/EYEDOL/naija-voices-hausa-split_0-0",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "Britzzy/nigerian-pidgin-evaluation",
+        "url": "https://huggingface.co/datasets/Britzzy/nigerian-pidgin-evaluation",
+        "license": "cc-by-4.0",
+        "languages": [
+          "pcm",
+          "en"
+        ]
+      },
+      {
+        "id": "michsethowusu/igbo-chichewa_sentence-pairs",
+        "url": "https://huggingface.co/datasets/michsethowusu/igbo-chichewa_sentence-pairs",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "Seniorprfect/nigerian-pidgin-blindspot-eval",
+        "url": "https://huggingface.co/datasets/Seniorprfect/nigerian-pidgin-blindspot-eval",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "michsethowusu/hausa-tumbuka_sentence-pairs",
+        "url": "https://huggingface.co/datasets/michsethowusu/hausa-tumbuka_sentence-pairs",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "Ekobwoy/nigerian-pidgin-biology-evaluation",
+        "url": "https://huggingface.co/datasets/Ekobwoy/nigerian-pidgin-biology-evaluation",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "ALIPHATIC/nigerian-pidgin-blindspot",
+        "url": "https://huggingface.co/datasets/ALIPHATIC/nigerian-pidgin-blindspot",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "Aletheia-ng/TinyStories_yoruba",
+        "url": "https://huggingface.co/datasets/Aletheia-ng/TinyStories_yoruba",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "michsethowusu/igbo-ganda_sentence-pairs",
+        "url": "https://huggingface.co/datasets/michsethowusu/igbo-ganda_sentence-pairs",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "michsethowusu/hausa-igbo_sentence-pairs",
+        "url": "https://huggingface.co/datasets/michsethowusu/hausa-igbo_sentence-pairs",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "ArtificialIman/naijaweb",
+        "url": "https://huggingface.co/datasets/ArtificialIman/naijaweb",
+        "license": "odc-by",
+        "languages": [
+          "ha",
+          "ig",
+          "yo"
         ]
       }
     ]
@@ -74,7 +271,7 @@
   "news": {
     "bbc_igbo": {
       "output": "corpus/manifests/bbc_igbo.jsonl",
-      "new_urls": 8
+      "new_urls": 12
     }
   }
 }
