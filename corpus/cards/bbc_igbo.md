@@ -68,11 +68,33 @@ live feed if it recurs or lengthens.
 | 2026-08-18 | 2 | 17 |
 | 2026-08-23 | 0 | 17 |
 | 2026-08-30 | 6 | 23 |
-| 2026-09-27 | 8 | 31 |
+| 2026-09-13 — **never previously documented in this card, see 2026-12-20 correction below** | 8 | 31 |
+| 2026-09-20 — **never previously documented in this card, see 2026-12-20 correction below** | 8 | 39 |
+| 2026-09-27 — **count corrected below** | 7 | 46 |
+| 2026-12-20 | 12 | 58 |
 
 Cumulative figure derived directly by counting and grouping lines in
-`corpus/manifests/bbc_igbo.jsonl` by `recorded` date (31 total, 8 of them
-`recorded: "2026-09-27"`), not accumulated from the prior card.
+`corpus/manifests/bbc_igbo.jsonl` by `recorded` date (58 total, 12 of them
+`recorded: "2026-12-20"`), not accumulated from the prior card.
+
+**2026-12-20 correction: the previous "2026-09-27" row (8 new, cumulative
+31) was wrong on both numbers.** Grouping every line in the manifest by
+`recorded` date finds **nine** distinct dates, not seven: in addition to
+the seven the prior card tracked, `2026-09-13` (8 lines) and `2026-09-20`
+(8 lines) are present, committed before this run started, with the same
+five-field shape as every other batch — not phantom entries in the style of
+the retracted 2026-09-06 row. `2026-09-27` itself has exactly **7** lines
+recorded that date, not 8 — the prior card's "8" for 2026-09-27 is exactly
+the 2026-09-13 batch's count, which suggests the two figures were
+transposed or the wrong date's lines were counted, not that the data
+changed. Old values: 8 new / 31 cumulative, as of "2026-09-27". New values:
+7 new / 46 cumulative, as of 2026-09-27 (23 carried over + 8 on 09-13 + 8 on
+09-20 + 7 on 09-27); 12 new / 58 cumulative, as of this run (2026-12-20).
+**Recommend to the reviewer:** this is the same pattern as
+`wikipedia_ig.md` flag 42 (real runs landing on disk without a matching
+card update) rather than the inverse `hf_catalog.md`/flag-37 pattern (a
+documented run with no trace on disk) — worth checking whether the same
+root cause (a triage step that can be skipped) explains both.
 
 **2026-09-27 correction: the "2026-09-06" row this table previously
 showed (5 new, cumulative 28) does not exist in the manifest.** Grouping
@@ -124,24 +146,38 @@ exist in `corpus/manifests/bbc_igbo.jsonl`; left here struck through in
 spirit (not deleted, per this project's policy of correcting in place with
 old/new values) rather than silently removed.
 
-**2026-09-27 gap check: a ~25-day silent gap, the largest yet recorded.**
-Checked directly against `corpus/manifests/bbc_igbo.jsonl`: this run's 8
-new items are published 2026-09-23 15:12 UTC through 2026-09-27 07:24 UTC;
-the previous real batch (`recorded: "2026-08-30"`) tops out at 2026-08-29
-15:12 UTC. That leaves **2026-08-29 through 2026-09-23, roughly 25 days,
-with zero recorded items** — five times longer than the 5-day gap flagged
-on 2026-08-23 and the largest gap this card has observed. At the
-batch-1 long-run rate (≈0.65 items/day) this window would statistically be
-expected to contain quite a few articles. Unlike the earlier, shorter gaps,
-a 25-day span is almost certainly wider than the RSS feed's sliding window
-(typically ~10–20 items), meaning this coverage loss is very likely
-**permanent and unrecoverable from this feed** — not a "check next run"
-observation. **Recommend to the reviewer:** treat this as confirmation, not
-just a repeat of the standing coverage caveat, and consider whether the
-ingestion workflow actually ran on its stated cadence between 2026-08-30
-and 2026-09-27 — a 28-day span between runs would itself explain a gap
-this size even with a healthy feed window, independent of the window-size
-question.
+**2026-09-27 gap check — retracted, see the 2026-12-20 correction below.**
+This entry originally claimed a ~25-day silent gap between 2026-08-29 and
+2026-09-23. That claim is now known to be wrong: the recovered 2026-09-13
+and 2026-09-20 batches (see the cumulative-size correction above) contain
+items published 2026-09-04 through 2026-09-19, which sit squarely inside
+the window this entry claimed was empty. Checking published-date gaps
+across the full, corrected manifest directly: the largest gap anywhere
+between 2026-07-21 and 2026-09-27 is **5.86 days** (2026-08-29 to
+2026-09-04) — ordinary feed cadence, not a coverage loss. Left here
+struck through in spirit rather than deleted, per this card's correction
+policy; see the 2026-12-20 entry below for the gap that is real.
+
+**2026-12-20 gap check: a ~71-day silent gap, now the largest ever
+recorded, and almost certainly a real coverage loss.** Checked directly
+against `corpus/manifests/bbc_igbo.jsonl`, sorted by `published` rather
+than `recorded` (the two can disagree, per the correction above): the
+latest item in the last confirmed-good batch (`recorded: "2026-09-27"`) is
+published 2026-09-27 07:24 UTC; this run's earliest new item is published
+2026-12-07 06:32 UTC. That is **70.96 days with zero recorded items** —
+roughly three times the retracted 25-day claim this section previously
+(wrongly) treated as the largest gap, and far beyond anything the RSS
+feed's sliding window (~10–20 items) could still hold by the time this run
+polled it. Unlike the 2026-09-27 entry's retracted claim, there is no
+undiscovered intervening batch to recover this one from: this run's own
+24-document Wikipedia batch and this card's corrected cumulative table
+agree that nothing was fetched from any of this project's three sources
+between 2026-09-27 and 2026-12-20 (roughly 12 weeks against a nominally
+weekly workflow). **Recommend to the reviewer:** this is very likely a
+real operational gap (the ingestion workflow not running on schedule for
+~12 weeks), not a feed-window artifact — worth checking GitHub Actions run
+history for `.github/workflows/corpus-ingestion.yml` directly, since the
+cron schedule itself (Sundays 04:00 UTC) has not changed.
 
 ## Known limitations and quality flags
 
