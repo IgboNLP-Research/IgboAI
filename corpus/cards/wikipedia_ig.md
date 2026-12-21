@@ -87,27 +87,37 @@ prior cards (see flag 21 for why the pre-2026-08-18 rows no longer apply to
 | 2026-09-06, incremental — **retracted, see flag 37** | ~~17~~ | ~~8,221~~ | ~~46,343~~ | no `corpus/raw/wikipedia_ig/2026-09-06.jsonl.gz` exists in this run's working tree |
 | 2026-09-27, incremental (raw file) | 24 | 18,860 | 104,916 | `recentchanges`, diacritic ratio 0.0712, this file read directly and in full; matches `corpus_run_summary.json` exactly |
 | 2026-09-27, incremental (deduplicated by title vs the three files that actually exist on disk: 2026-08-18/23/30) | **22 net-new titles, 2 repeats** | n/a | n/a | see flag 37 for the repeats, one of which is the flag-27 stagnation pattern recurring on a single title three runs later |
+| 2026-09-13, incremental (raw file) — **never previously documented in this card, see flag 42** | 25 | 15,013 | 84,089 | `recentchanges`, diacritic ratio 0.07214, this file read directly and in full; matches a file present on disk since before this run started |
+| 2026-09-20, incremental (raw file) — **never previously documented in this card, see flag 42** | 24 | 17,420 | 98,816 | `recentchanges`, diacritic ratio 0.07159, this file read directly and in full; matches a file present on disk since before this run started |
+| 2026-12-20, incremental (raw file, this run) | 24 | 12,911 | 72,671 | `recentchanges`, diacritic ratio 0.07213, this file read directly and in full; matches `corpus_run_summary.json` exactly |
+| 2026-12-20, incremental (deduplicated by title vs all six prior incremental files on disk: 2026-08-18/23/30, 09-13, 09-20, 09-27) | **24 net-new titles, 0 overlap** | n/a | n/a | see flag 42 |
 
 The 50,623 figure is not from a file I opened; it is read from
 `mt_probe_summary.json` (`scripts/mt_prevalence_probe.py`, committed at repo
-root), which itself streamed all 11 shards. I did not decompress the 47 MB
-of dump shards directly, per this run's turn-budget instruction. The 21/
-22,827/130,182 figures for the incremental file **were** derived directly,
-from a full single-pass read of the one file this run actually added
-(`corpus/raw/wikipedia_ig/2026-08-18.jsonl.gz`, matching
-`corpus_run_summary.json` exactly, confirming there is nothing else this run
-produced in that file).
+root), which itself streamed all 11 shards. The dump shards
+(`corpus/raw/wikipedia_ig/dump-2026-08-19/shard-*.jsonl.gz`, ~5MB each, 47MB
+total) were not decompressed this run either, consistent with every prior
+run's practice. **The seven small incremental daily files are a different
+matter: at 29–52KB each they are nowhere near the 5MB-shard turn-budget
+concern, and this card's practice since 2026-08-18 has been to read each one
+directly in full** (see every "read directly and in full" row in the table
+above). This run did the same, in one pass over all seven files at once
+(flag 42), rather than treating the general "don't scan `corpus/raw/`"
+guidance as applying to files the stated rationale does not describe.
 
-**Practical corpus size as of 2026-09-27: on the order of 50,688 unique
-documents** (50,623 dump + 65 unique incremental titles — see flag 37 for
-why this is 65, not the previously-claimed 60). Raw storage under
-`corpus/raw/wikipedia_ig/` holds 88 incremental records (21 + 21 + 22 + 24)
-across the four dated files that actually exist on disk, for those 65
-distinct titles — one of which, `Akwụkwọ Pickwick (ihe nkiri 1952)`, was
-fetched three separate times with fully byte-identical text each time (see
-flag 37), so raw record counts overstate corpus growth even more than
-title deduplication alone suggests. Token/character/diacritic aggregates
-for the dump portion are currently unknown corpus-wide (flag 23); do not
+**Practical corpus size as of 2026-12-20: on the order of 50,760 unique
+documents** (50,623 dump + 137 unique incremental titles — see flag 42: the
+incremental total jumped from the previously-reported 65 because two whole
+batches, 2026-09-13 and 2026-09-20, existed on disk but were never counted
+by any prior card revision). Raw storage under `corpus/raw/wikipedia_ig/`
+holds 161 incremental records (21 + 21 + 22 + 25 + 24 + 24 + 24) across the
+seven dated files that actually exist on disk, for those 137 distinct
+titles — 22 titles recur across files with zero text change, the same
+null-edit/`recentchanges`-resurfacing pattern flags 27 and 38 already
+describe (see flag 42 for the full list), so raw record counts continue to
+overstate corpus growth beyond what title deduplication alone shows.
+Token/character/diacritic aggregates for the dump portion are currently
+unknown corpus-wide (flag 23); do not
 quote a corpus-wide `diacritic_char_ratio` until that is fixed.
 
 **Backfill status: DONE**, via the dump (`backfill_done: true`,
@@ -137,7 +147,12 @@ content as unverifiable rather than authoritative. Flags dated
 **2026-09-27** are from this run's 24-document incremental batch, read in
 full and title-checked against the union of the three prior incremental
 files that actually exist on disk (2026-08-18, 2026-08-23, 2026-08-30 —
-not 2026-09-06).
+not 2026-09-06). Flags dated **2026-12-20** are from a single Python pass
+reading all seven incremental files that exist on disk at once (2026-08-18,
+08-23, 08-30, 09-13, 09-20, 09-27, 12-20), including the 2026-09-13 and
+2026-09-20 batches this card had never previously examined (flag 42); the
+per-document sample citations in this section are specifically from this
+run's own 24-document 2026-12-20 batch unless stated otherwise.
 
 ### 1. One document is 86% of the batch — batch-level statistics are meaningless
 
@@ -793,6 +808,108 @@ same broader family of citation-marker extraction residue. Cosmetic at
 the single-document level; worth folding into the `markup_leakage`
 heuristic's evidence base (flag 29) rather than treating as its own
 pattern.
+
+### 42. 2026-12-20 — Two whole incremental batches (2026-09-13, 2026-09-20) existed on disk but were never counted by this card; corrected cumulative totals
+
+A single pass over every `corpus/raw/wikipedia_ig/*.jsonl.gz` incremental
+file found two dated files, `2026-09-13.jsonl.gz` (25 documents) and
+`2026-09-20.jsonl.gz` (24 documents), that are not phantom files in the
+style of the retracted 2026-09-06 batch (flag 37) — they are present on
+disk, were already committed before this run started, and their per-file
+stats (25 docs/15,013 tokens/84,089 chars/0.07214 ratio; 24 docs/17,420
+tokens/98,816 chars/0.07159 ratio respectively) are internally consistent
+with every other file in this card. No card revision between 2026-09-27 and
+this run ever mentions either file. This is the inverse of the flag-37
+situation: there, a documented run left no trace on disk; here, real runs
+landed on disk and left no trace in documentation.
+
+Re-deriving from source, across all seven incremental files that exist
+today (2026-08-18, 08-23, 08-30, 09-13, 09-20, 09-27, 12-20): **161 raw
+records, 137 unique titles.** 22 titles recur across more than one file;
+checking each recurring title's `text` field directly finds the same two
+failure patterns already catalogued — most recur as exact byte-identical
+duplicates (the `recentchanges` null-edit resurfacing pattern of flags 27
+and 38, e.g. `Akwụkwọ Pickwick (ihe nkiri 1952)` now sighted a fourth time,
+still byte-identical every time), and one title,
+`"Philippines, Province of China" ọkọlọtọ`, recurs between 2026-09-13 and
+2026-09-20 specifically. **Old value for cumulative incremental corpus
+size: 65 unique titles / 88 raw records (as of 2026-09-27, flag 37-38). New
+value: 137 unique titles / 161 raw records (as of 2026-12-20).** Most of
+that growth (48 titles) is the two previously-uncounted batches, not new
+fetching since 2026-09-27; only 24 titles are genuinely new since the last
+card update. **Recommend to the reviewer:** check CI/workflow run history
+to confirm whether 2026-09-13 and 2026-09-20 each had their own PR that
+merged without a card update, or whether one PR silently carried both
+runs' raw output — either way, the triage step is evidently skippable in
+the current workflow, which is the same structural gap flag 23 already
+raised about the dump path's summary file.
+
+### 43. 2026-12-20 — This run's batch has zero stub-template and zero draft-namespace documents, the first batch this card can say that about
+
+Checked directly: none of this run's 24 titles match the date-stub shape of
+flag 6 or the election-template shape of flag 8, and none carry a
+`Draft:`-style namespace prefix (flag 36). All 24 are substantive
+biographical or topical articles (people, a film, a river, a historical
+period). Zero of the 24 carry either heuristic flag (`archaic_register`,
+`mt_suspect_orthography`) in the raw file, consistent with the batch's
+diacritic ratio (0.07213) sitting in the normal range this card has
+established rather than at either near-zero or unusually-high extreme. This
+is one batch, not evidence the stub problem is resolved corpus-wide (flag
+11's caution applies equally here), but it is the first batch this card can
+describe as free of that specific defect family.
+
+### 44. 2026-12-20 — Inconsistent date formatting and a dropped-verb duplicated-noun artifact in the same document (`Jan Domela`)
+
+`Jan Domela` opens: `"Jan Marinus Domela (August 22, 1894 na The Hague -
+Ọgọst 1, 1973 na Santa Monica, California [1] ) bụ onye omenkà..."` — the
+first birth/death date is rendered in unlocalised English (`August 22,
+1894`), the second in Igbo-transliterated month form (`Ọgọst 1, 1973`), for
+the same person in the same parenthetical. Separately, the same document
+twice uses a duplicated noun where a verb appears to have been dropped:
+`"ọ nọ n'akwụkwọ akwụkwọ ụlọ na Switzerland"` and `"ọ akwụkwọ akwụkwọ na Los
+Angeles School of Illustration and Painting"` — both read as if a verb like
+`gụrụ`/`gara` ("studied"/"attended") was removed, leaving `akwụkwọ`
+("book"/school) duplicated with no verb between the pronoun and the object.
+This is the same dropped-token family flags 8 and 20 already catalogued
+(there, a dropped subject pronoun or templated verb slot), but a new
+manifestation: a dropped verb specifically, recurring twice within one
+document. The document also misspells the subject's own name once in the
+body (`"1928 Dolema, onye na-ese ihe osise"` for `Domela`, the article's
+title spelling) and carries a stray space before a footnote bracket
+(`"America [1] )"`), both minor instances of extraction-residue already
+documented at the family level (flags 3/18/22/25/31/34/39, 17).
+
+### 45. 2026-12-20 — An untranslated English adjective and an apparent dropped clause, same sentence (`Moffie`)
+
+`Moffie`'s synopsis ends: `"...n'ebe obi ọjọọ.  a sitere na mkparị
+homophobic na South Africa nke a na-eji eme ihe maka nwoke."` — two spaces
+after the period, then a sentence that opens lower-case `a` rather than a
+capitalised subject, and leaves the English adjective `homophobic`
+untranslated inside otherwise-Igbo prose. The lower-case opening reads as
+though a clause was dropped before it (compare flag 20's dropped leading
+pronoun), and the untranslated adjective is the same English-residue
+pattern flags 24 and 35 already catalogued as a lower bound on MT
+prevalence across the dump — this is a fresh instance found directly in an
+incremental-path document, not the dump.
+
+### 46. 2026-12-20 — Infobox field labels rendered as literal prose lines, a markup-leakage manifestation not previously catalogued (`Goldie Harvey`)
+
+`Goldie Harvey` opens with six consecutive lines that are evidently
+infobox field labels and values read out as plain text rather than
+narrative prose: `"Goldie Harvey\nAha ọmụmụ - Susan Oluwabimpe Filani\nAfọ
+ọmụmụ - 23 Oktoba 1981 Lagos, Nigeria\nAfọ Ọ nwụrụ - 14 Febụwarị 2013..."`,
+before the article's actual prose paragraph begins. Unlike the markup-
+leakage family already catalogued (flags 3, 18, 22, 25, 31, 34, 39 — raw
+HTML/wikitext tags or unexpanded template names surviving extraction),
+this text is clean, well-formed Igbo with no stray markup characters; the
+defect is structural, not textual — an infobox's field/value pairs
+rendered as a `label - value` line list that `explaintext` could not
+distinguish from body prose. Same practical effect as the other markup-
+leakage instances (non-prose content occupying space that downstream LM
+training or sentence-segmentation would treat as running text), but a
+distinct underlying cause worth tracking separately if the `markup_leakage`
+heuristic proposed in flag 29 is implemented, since a tag/template regex
+would not catch this shape.
 
 ## Intended uses
 
