@@ -68,11 +68,31 @@ live feed if it recurs or lengthens.
 | 2026-08-18 | 2 | 17 |
 | 2026-08-23 | 0 | 17 |
 | 2026-08-30 | 6 | 23 |
-| 2026-09-27 | 8 | 31 |
+| 2026-09-13 | 8 | 31 |
+| 2026-09-20 | 8 | 39 |
+| 2026-09-27 | 7 | 46 |
+| 2026-11-29 | 14 | 60 |
 
 Cumulative figure derived directly by counting and grouping lines in
-`corpus/manifests/bbc_igbo.jsonl` by `recorded` date (31 total, 8 of them
-`recorded: "2026-09-27"`), not accumulated from the prior card.
+`corpus/manifests/bbc_igbo.jsonl` by `recorded` date (60 total, 14 of them
+`recorded: "2026-11-29"`), not accumulated from the prior card.
+
+**2026-11-29 correction: the previous "2026-09-27: 8 new, cumulative 31"
+row was wrong, and two intervening runs (2026-09-13, 2026-09-20) were never
+triaged into this card.** Grouping every line in the manifest by `recorded`
+date finds nine distinct dates, not seven: the previous table jumped
+straight from 2026-08-30 to 2026-09-27 and skipped `recorded: "2026-09-13"`
+(8 lines) and `recorded: "2026-09-20"` (8 lines) entirely — both of which
+are genuinely present in the manifest on disk, unlike the phantom
+"2026-09-06" date corrected in the prior entry. The old "2026-09-27: 8 new"
+row also does not match a direct count: this run finds exactly **7** lines
+with `recorded: "2026-09-27"`, not 8 (8 is the correct count for
+`2026-09-13`, suggesting the two got conflated when the card-writing pass
+was skipped for 09-13/09-20). Old cumulative value: 31. New value: 46
+(23 verified + 8 + 8 + 7), with this run's 14 bringing the total to 60.
+Read together with the matching two-runs-behind gap in `wikipedia_ig.md`'s
+cumulative-size section: the triage pass, not the fetcher, is what fell
+behind — both raw sources show real, undamaged data for 09-13 and 09-20.
 
 **2026-09-27 correction: the "2026-09-06" row this table previously
 showed (5 new, cumulative 28) does not exist in the manifest.** Grouping
@@ -123,6 +143,28 @@ above.** This entry described a run and a manifest state that do not
 exist in `corpus/manifests/bbc_igbo.jsonl`; left here struck through in
 spirit (not deleted, per this project's policy of correcting in place with
 old/new values) rather than silently removed.
+
+**2026-09-13 / 2026-09-20 gap check (backfilled this run, see the
+cumulative-size correction above):** `published` ranges, checked directly,
+are 2026-09-04 to 2026-09-12 (09-13 batch) and 2026-09-15 to 2026-09-19
+(09-20 batch) — contiguous with each other and with the 09-27 batch's
+2026-09-23 start, aside from an unremarkable ~3-day seam each time. No
+gap-of-concern in this stretch; the only problem with this window was that
+it was never written up, not that coverage was missing.
+
+**2026-11-29 gap check: a ~58-day silent gap, more than double the
+previous largest.** The last item recorded before this run
+(`recorded: "2026-09-27"`) has `published` up to 2026-09-27 07:24 UTC; this
+run's earliest new item is published 2026-11-24 13:52 UTC. That is
+**2026-09-27 through 2026-11-24, roughly 58 days, with zero recorded
+items** — far wider than the RSS feed's sliding window (~10-20 items), so
+per the 2026-09-27 entry's reasoning this coverage loss is almost certainly
+**permanent and unrecoverable from this feed**. **Recommend to the
+reviewer:** this is the second gap of this unrecoverable size in three
+runs (the first was 2026-08-29 to 2026-09-23); check the ingestion
+workflow's actual run history rather than assuming the nominal weekly
+cadence held, since an infrequently-running workflow would produce exactly
+this symptom independent of feed window size.
 
 **2026-09-27 gap check: a ~25-day silent gap, the largest yet recorded.**
 Checked directly against `corpus/manifests/bbc_igbo.jsonl`: this run's 8
@@ -179,6 +221,19 @@ are **not reproducible from the manifest alone**, since (see above) no
   working from the manifest alone, without also capturing feed content at
   fetch time, cannot repeat that check — only `url` and `published` are
   available for any such analysis going forward.
+- **2026-11-29 — one item this run has an empty `published` field.**
+  `https://www.bbc.co.uk/igbo/live/cvn0d2jkrj28t...` (note the `/live/` path
+  segment, unlike every other URL's `/articles/` segment) has
+  `"published": ""`. Checked directly: this is the only record in the
+  60-line manifest with an empty `published` value. Live-blog-style BBC
+  pages evidently do not carry a fixed RSS `pubDate` the way article pages
+  do. Practical effect: any date-based analysis (the gap checks above, or a
+  future per-item join against republish/update times) will silently
+  mis-sort or crash on this record if it assumes `published` always parses.
+  **Recommend to the reviewer:** either filter out `/live/`-path URLs at
+  fetch time (they are a different content type from the articles this
+  manifest otherwise indexes) or have the fetcher fall back to `recorded`
+  when `pubDate` is absent, rather than writing an empty string.
 
 ## Intended uses
 
