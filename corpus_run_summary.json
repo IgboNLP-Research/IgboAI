@@ -1,56 +1,56 @@
 {
-  "run_date": "2026-09-27",
+  "run_date": "2026-12-27",
   "mode": "all",
   "wikipedia": {
     "wikipedia_ig": {
-      "output": "corpus/raw/wikipedia_ig/2026-09-27.jsonl.gz",
+      "output": "corpus/raw/wikipedia_ig/2026-12-27.jsonl.gz",
       "titles_listed": 500,
       "skipped_stub": 476,
       "skipped_markup": 0,
       "documents": 24,
-      "tokens_ws": 18860,
-      "chars": 104916,
-      "diacritic_char_ratio": 0.07121,
+      "tokens_ws": 18723,
+      "chars": 104912,
+      "diacritic_char_ratio": 0.06606,
       "samples": [
         {
-          "title": "2011 Nhọrọ Senate nke Naijiria na Kaduna Steeti",
-          "url": "https://ig.wikipedia.org/wiki/2011_Nh%E1%BB%8Dr%E1%BB%8D_Senate_nke_Naijiria_na_Kaduna_Steeti",
-          "excerpt": ".Emere ntuli aka ndị Sineti nke afọ 2011 na Kaduna steeti n'abalị itoolu n'ọnwa Eprel, afọ 2011, iji họpụta ndị otu Sineti na Naijiria ga-anọchi anya steeti Kaduna.  Yusuf Datti Baba-Ahmed na-anọchi anya Kaduna North na Mohammed Saleh na-anọchite anya Kaduna Central meriri n'usoro Congress for Progressive Change, ebe Nenadi Usman nọchitere Kaduna South n'ọkwa ndị Peoples Democratic Party.\n."
+          "title": ".308 Norma Magnum",
+          "url": "https://ig.wikipedia.org/wiki/.308_Norma_Magnum",
+          "excerpt": "Nils Kvale kere cartridge .308 Norma Magnum (7.62×65mmBR) na Norma, Sweden.  Dị ka nnukwu .358 Norma Magnum ọ dabere na 300 H&H magnum dị mkpụmkpụ.[1][2]  Ọ yiri nnukwu anụ ọhịa .30-338 Magnum katrij.  \nKvale haziri katrij anụ kara, 8mm Kvale, na 1949. Nke a nyere katrij ike magnum site na ịweghachi ihe nfe 8mm Mauser M98 egbe.  [1] Edere nkuzi ndị a na-eke na katrij a na .308 na .358 Norma Magnum.\nỌ bụ ebe na a ka na-ewu ewu, .308 Norma Magnum ka .300 Winchester Magnum nọchiri nke ukwuu, tumadi n'ihi na e nwere rifles chambered na caliber a.   \n\n\n== Ntụaka ==\n\n\n== Ọgụgụ ọzọ ==\nKvale, Nils. \"K"
         },
         {
-          "title": "Akwụkwọ Pickwick (ihe nkiri 1952)",
-          "url": "https://ig.wikipedia.org/wiki/Akw%E1%BB%A5kw%E1%BB%8D_Pickwick_(ihe_nkiri_1952)",
-          "excerpt": "The Pickwick Papers bụ Ihe nkiri ihe nkiri na-atọ ọchị nke akụkọ ihe mere eme nke Britain nke afọ 1952 nke Noel Langley dere ma duzie na James Hayter, James Donald, Nigel Patrick na Joyce Grenfell. Ọ dabeere na akwụkwọ akụkọ Charles Dickens nke 1837 nke otu aha ahụ. Ọ bụ Renown Pictures mere ya bụ ndị wepụtara ihe nkiri Dickens ọzọ Scrooge n'afọ gara aga.\nEmere ihe nkiri ahụ na Nettlefold Studios na Walton-on-Thames. E sere ya na oji na ọcha, Onye nduzi nka Frederick Pusey na ejiji Beatrice Dawson mepụtara ihe nkiri ahụ. Emere ya na Gaumont Cinema na Haymarket na London na 14 Nọvemba 1952.  'a"
+          "title": "Ada Nield Chew",
+          "url": "https://ig.wikipedia.org/wiki/Ada_Nield_Chew",
+          "excerpt": "Ada Nield Chew (28 Jenụwarị 1870 - 27 Disemba 1945) bụ onye na-eme mkpọsa na onye na-akwado ụmụ nwanyị na Britain. Aha ya dị na ihe oyiyi Millicent Fawcett na Parliament Square, London.\n\n\n== Ndụ ==\nA mụrụ Nield na White Hall Farm, Talke o Tian the Hill, nso Butt Lane na North Staffordshire na 28 Jenụwarị 1870, nwa nwanyị Willam na Jane (née Hammond) Nield. Ọ bụ otu n'ime ụmụ iri na atọ. Ọ hapụrụ ụlọ akwụkwọ mgbe ọ dị afọ iri na otu iji nyere nne ya aka ilekọta ụlọ na ezinụlọ. \nMgbe ọ dị afọ iri abụọ na abụọ, ọ rụrụ ọrụ dị ka onye na-akwa ákwà n'ụlọ ọrụ mmepụta ihe dị na Crewe, Cheshire, mana a"
         },
         {
-          "title": "Asha Khemka",
-          "url": "https://ig.wikipedia.org/wiki/Asha_Khemka",
-          "excerpt": "Dame Asha Khemka DBE DL (amụrụ n'ọnwa Ọktoba n'afọ 1951,  na Sitamarhi, Bihar)   bụ onye bụbu onye nkuzi nke gbara arụkwaghịm dị ka onye isi na onye isi oche na West Nottinghamshire College na ngwụcha afọ 2018 mgbe kọleji ahụ nwere nsogbu ego.    Ọ sonyeere kọleji na 2006, nọchiri Di McEvoy-Robinson. Tupu ọ gbaa arụkwaghịm n'ọnwa Ọktoba afọ 2018 ọ bụ otu n'ime ndị a na-akwụ ụgwọ kachasị elu na ngalaba ahụ. \n\n\n== Nsọpụrụ ==\nE nyere Khemka ihe nrite OBE (Order of the British Empire) dị ka akụkụ nke 2009 New Year Honours, nke Elizabeth nke Abụọ, mgbe ahụ The Queen, gosipụtara na Buckingham Palace"
+          "title": "Akinola Alada",
+          "url": "https://ig.wikipedia.org/wiki/Akinola_Alada",
+          "excerpt": "Akinola Alada bụ ọkammụta si  Naijiria n'isi ọmụmụ physiology na Mahadum Ibadan na onye bụbu Dean nke ụmụ akwụkwọ nke mahadum ahụ.\n\n\n=== Mmalite Ndụ na Agụmakwụkwọ Ya ===\nAmụrụ Akinola Alada na Naijiria, o nwetara nzere BSc (Hons) ya n'isi ọmụmụ Human Anatomy and Physiology site na Mahadum Cairo n'afọ 1985, O nwetara nzere MSc ya n'afọ 1988 e wee bulite ya n'ọkwa ịbụ ọkammụta nke physiology, endocrinology and  metabolism n'afọ 2005 na Mahadum Ibadan \n\n\n=== Ọrụ Ya Dika Onye Gụrụ Aakwụkwọ ===\nỌ bụ onye isi ngalaba Human physiology site n'afọ 2001 ruo 2003 ma ahọpụtakwa ya na 2010 ruo 2012. Ugbu "
         },
         {
-          "title": "Brian Murray (onye na-eme ihe nkiri)",
-          "url": "https://ig.wikipedia.org/wiki/Brian_Murray_(onye_na-eme_ihe_nkiri)",
-          "excerpt": "Brian Murray (onye a  Bell; ubochi iri Septemba otu puku narị itoolu iri atọ na asaa ruo ụbọchị iri abụo Ọgọst afọ puku abuo na iri na asatọ)  bụ onye na-eme ihe nkiri na onye nduzi ihe nkiri nke Ndịda Afrika nke a nabatara na Aulo ọmụma ebe nkiri Amerika na afọ puku abụọ na anọ .  \n\n\n== Akụkọ ndụ ==\nA mụrụ Murray dị ka Brian Bell na Johannesburg, nwa Mary Dickson (née Murray) na Alfred Bell, onye na-egwu golf.\n\n\n== Ọrụ ==\nMurray mere nke mbụ ya na Broadway na egwuregwu ihe nile n'oge dị mma na afo otu puku narị itoolu iri isii na ise N'afọ otu puku narị itoolu iri isii na isii, ọ pụtara dị ka"
+          "title": "Alụrụ Ma Na-ebi N'Alụghị",
+          "url": "https://ig.wikipedia.org/wiki/Al%E1%BB%A5r%E1%BB%A5_Ma_Na-ebi_N%27Al%E1%BB%A5gh%E1%BB%8B",
+          "excerpt": "but Living Single  Ihe nkiri ịhụnanya nke Naijiria nke afọ 2012, nke Tunde Olaoye duziri na Funke Akindele, Josef Benjamin, Joke Silva, Tina Mba, Kiki Omeili na Femi Brainard.    Ihe nkiri  sitere n'ike mmụọ nsọ nke otu aha nke Pastor Femi Faseru nke KICC Lagos [1] ma na-akọ akụkọ Kate (Funke Akindele), nwanyị na-arụ ọrụ nke lụrụ onye ọchụnta ego, Mike (Joseph Benjamin). A chọpụtara na Mike nwere ọrịa kansa akpa ume; Kate ga-ahọrọ ma ọ bụ wepụ ezumike n'ọrụ ka ya na di ya nọrọ mgbe ọ na-agbake site na ịwa ahụ ya, ma ọ bụ nọrọ na-etinye onwe ya na ụlọ ọrụ ya nke ugbu a nwere nnukwu ohere iji me"
         },
         {
-          "title": "Conjestina Achieng",
-          "url": "https://ig.wikipedia.org/wiki/Conjestina_Achieng",
-          "excerpt": "Conjestina Achieng (amụrụ na 20 Ọktoba 1977 n'obodo Umiru, Yala division, Siaya District. Conjestina bụ nwa nke ise a mụrụ n'ezinụlọ dị mmadụ iri. Nna ya Clement Adalo bụ onye ọrụ ahụike lara ezumike nká na nne ya bụ Gertrude Auma. Nwanne ya nwoke nke okenye, Joseph Kusimba bụbu onye na-akụ ọkpọ nke na-elekọta klọb ịkụ ọkpọ na Mathare, Nairobi.Ọ bụ nwanyị Kenya na-akụ ọkpọ nke a na-akpọ \"Hands of Stone\" ma bụrụ onye nke ise n'ụwa. Ọ ghọrọ nwanyị Afrịka mbụ nwere aha mba ụwa mgbe ọ meriri Ugandan Fiona Tugume iji nweta aha WIBF Middleweight. Ọ nwetakwara mmeri n'ọnọdụ esemokwu na WBC nke oge ah"
+          "title": "Apa United F.C.",
+          "url": "https://ig.wikipedia.org/wiki/Apa_United_F.C.",
+          "excerpt": "Apa United bụ klọb bọọlụ Naijiria.Ha na-egwu na Nigeria Amateur League Division Two . \nRuo afọ 2012, ha gbara bọọlụ n'ọkwa nke abụọ nke Njikọ Mba Naịjirịa..  na afọ abụọ na nke atọ na Njikụ Mba Naịjarịa, ruo n'ọnwa Mee afọ 2015.  Ha dị na Otukpo na 1,000 Otukpo Township Stadium..E nwere atụmatụ maka ámá egwuregwu ọzọ.\n\n\n== Ihe edeturu =="
         },
         {
-          "title": "Eco Creatures: Save the Forest",
-          "url": "https://ig.wikipedia.org/wiki/Eco_Creatures:_Save_the_Forest",
-          "excerpt": "Eco Creatures: Save the Forest, nke a maara dị ka Ecolis na Japan nakwa dị ka E Colis: Save the forest na Europe, bụ egwuregwu vidio na-eme n'oge maka Nintendo DS video game console. Ọ bụ LightWeight na Headlock Corporation mepụtara ya ma wepụta ya na Japan na August 23, 2007 site na Interchannel; na North America na March 4, 2008 site na Majesco Entertainment; na Europe na June 13, 2008 site na Rising Star Games. Eco Creatures bụ nke World Wide Fund for Nature na-akwado.\n\n\n== Nkọwa ==\nNdị bi n’Osisi Mana biri n’udo na nkwekọ ruo ọtụtụ afọ mgbe Alaeze ahụ dị nso malitere ibibi osisi iji gbasaa"
+          "title": "Azza El Siddique",
+          "url": "https://ig.wikipedia.org/wiki/Azza_El_Siddique",
+          "excerpt": "Azza El Siddique ( Arabic  </link> , amuru na Khartoum, Sudan 1984) bu onye omenka anya Canada- Sudanese dabere na New Haven, Connecticut . O nwere Master of Fine Arts na Mahadum Yale (2019) yana nzere bachelọ nke Fine Arts na Mahadum OCAD .  Ezinụlọ ya kwagara Vancouver, British Columbia mgbe ọ dị afọ anọ. \n\n\n== Ndụ na ọrụ ==\n\n\n== Ụdị ==\nOmume Azza El Siddique na-agbagharị gburugburu ajụjụ nke ike, nwa oge, ebe nchekwa, njirimara, na ebe, nke na-esitekarị na nkà mmụta ihe ochie. Ụfọdụ n'ime ihe ndị ọ na-eji gụnyere ụrọ, mmanụ na-esi ísì ụtọ, ígwè, mmiri, ọkụ, na anwụrụ ọkụ, tinyere ike ndọda "
         },
         {
-          "title": "Fifi Cooper",
-          "url": "https://ig.wikipedia.org/wiki/Fifi_Cooper",
-          "excerpt": "Refilwe Boingotlo Moeketsi (amụrụ n'abalị̀ iri abụọ na anọ nke ọ̀nwa Ọktoba afo 1991), nke a maara dịka Fifi Cooper bụ onye na-edekọ egwu na South Africa. Fifi Cooper malitere ọrụ egwu ya dị ka onye na-agụ egwu R&B tupu mgbasasi egwu ya ahụ ya ka ọ wepụtara egwu rap ya \"Chechela Morago\" n'afọ 2010. N'afọ 2015, o wepụtara abọm studio mbụ ya nke nwetara ihe nrite 20FIFI .\n\n\n== Mbido ndụ na agụmakwụkwọ ==\nFifi Cooper bụ nwa ikpeazụ n'ime ụmụ atọ. Ọ gụrụ akwụkwọ n'oge ọ bụ nwata na Montshiwa, Mahikeng, South Africa, ebe o jikwa mgbalị ya na-ịbụ abụ na ịgba egwú mee ihe. Ọ gụsịrị akwụkwọ sekọndrị y"
+          "title": "Beverly Osu",
+          "url": "https://ig.wikipedia.org/wiki/Beverly_Osu",
+          "excerpt": "Beverly Ada Mary Osu (a muru ya na ubochi nke iri abuo na asaa onwa Septemba, na afo otu puku na nari itenani na iri itenani na abuo) bu onye na-eme ihe nkiri vixen nke Naijiria, ihe nlere na onye na -eme ihe nkiri.  A maara ya nke ọma maka ọrụ ya na ọtụtụ ihe nkiri yana maka isonye na oge 8 nke <i id=\"mwDQ\">Big Brother Africa</i> .   Osu meriri na Model nke afọ na puku abuo na iri na otu na Dynamix All Youth Awards. \n\n\n== Ndụ nwata na agụmakwụkwọ ==\nA muru Osu, onye sitere na Delta Steeti na Lagos Steeti, na ndịda ọdịda anyanwụ Naịjirịa.  Osu nwetara agụmakwụkwọ mbụ ya site na Daughters of Di"
         },
         {
-          "title": "Hilda Tadria",
-          "url": "https://ig.wikipedia.org/wiki/Hilda_Tadria",
-          "excerpt": "Hilda M. Tadria bụ onye na-ahụ maka ihe ndị ruuru ụmụ nwanyị na Uganda, ọkachamara na mmepe mmekọrịta mmadụ na ibe ya, na onye isi nchịkwa nke Mentoring and Empowerment Programme for Young Women in Uganda (MEMPROW). Ọ na-adụ ndị NGO ọdụ n'ụwa niile gbasara okike, njikwa ụlọ ọrụ na mmepe mmekọrịta mmadụ na ibe ya, ọ bụkwa osote prọfesọ na Mahadum Makerere.\n\n\n== Oge ọ malitere ==\nTadria nwere nzere bachelọ na Sociology site na Mahadum Makerere, nzere mastas na Social Anthropology site na Newnham College, Cambridge, England, yana nzere PhD na Social Anthropology site na Mahadum Minnesota, US..\n\n\n"
+          "title": "Cauleen Smith",
+          "url": "https://ig.wikipedia.org/wiki/Cauleen_Smith",
+          "excerpt": "Cauleen Smith (amuru ya na Septemba 25, 1967) bu onye amuru ihe onyonyo na onye na-ese ihe n’igwe. A maara ya nke ọma maka ihe nkiri ihe nkiri Drylongso ya na ọrụ nnwale ya nke na-ekwu maka njirimara African-American, kpọmkwem ihe na-eche ụmụ nwanyị ojii ihu taa.  Smith ugbu a bụ prọfesọ na ngalaba nka na Mahadum California - Los Angeles . \n\n\n== Agụmakwụkwọ ==\nNa 1991, Smith dechara BA na Cinema na Mahadum San Francisco State .  Mgbe ọ na-amụrụ ihe n'ebe ahụ, ọ dechara ọtụtụ ihe nkiri, gụnyere Daily Rains, bụ nke e dechara na 1990, na Chronicles of a Liing Spirit nke Kelly Gabron, bụ nke emech"
         }
       ],
       "backfill_done": true
@@ -58,23 +58,290 @@
   },
   "hf_catalog": {
     "output": "corpus/catalog/hf_datasets.json",
-    "total": 291,
+    "total": 314,
     "failed_terms": [],
     "new_since_last_run": [
       {
-        "id": "9jatesters/9javoice-igbo",
-        "url": "https://huggingface.co/datasets/9jatesters/9javoice-igbo",
-        "license": "cc-by-nc-4.0",
+        "id": "African-Languages-Lab/fgeval-main-2026-11",
+        "url": "https://huggingface.co/datasets/African-Languages-Lab/fgeval-main-2026-11",
+        "license": "other",
+        "languages": [
+          "multilingual"
+        ]
+      },
+      {
+        "id": "IntelligenceResearchLab/Hausa",
+        "url": "https://huggingface.co/datasets/IntelligenceResearchLab/Hausa",
+        "license": "UNKNOWN",
+        "languages": [
+          "ha"
+        ]
+      },
+      {
+        "id": "Sayari-ai/AfricanLanguagesCorpusfinal_v1",
+        "url": "https://huggingface.co/datasets/Sayari-ai/AfricanLanguagesCorpusfinal_v1",
+        "license": "cc-by-sa-4.0",
+        "languages": [
+          "aa",
+          "af",
+          "ak",
+          "am",
+          "ann",
+          "ar",
+          "ary",
+          "arz",
+          "bm",
+          "bol",
+          "dag",
+          "dga",
+          "din",
+          "ee",
+          "fat",
+          "ff",
+          "fon",
+          "fr",
+          "gpe",
+          "gur",
+          "guw",
+          "ha",
+          "hz",
+          "ig",
+          "igl",
+          "kab",
+          "kai",
+          "kaj",
+          "kbp",
+          "kcg",
+          "kg",
+          "ki",
+          "kj",
+          "knc",
+          "kr",
+          "kus",
+          "lg",
+          "ln",
+          "mg",
+          "mos",
+          "ng",
+          "nqo",
+          "nr",
+          "nso",
+          "nup",
+          "ny",
+          "om",
+          "pcm",
+          "rn",
+          "rw",
+          "sg",
+          "shi",
+          "sn",
+          "so",
+          "ss",
+          "st",
+          "sw",
+          "ti",
+          "tig",
+          "tn",
+          "ts",
+          "tum",
+          "tw",
+          "ve",
+          "wo",
+          "xh",
+          "yo",
+          "zgh",
+          "zu"
+        ]
+      },
+      {
+        "id": "Africanvoice/igbo_african_voice",
+        "url": "https://huggingface.co/datasets/Africanvoice/igbo_african_voice",
+        "license": "cc-by-4.0",
         "languages": [
           "ig"
         ]
+      },
+      {
+        "id": "EYEDOL/nigerian-pidgin-audio-text",
+        "url": "https://huggingface.co/datasets/EYEDOL/nigerian-pidgin-audio-text",
+        "license": "cc-by-4.0",
+        "languages": [
+          "pcm"
+        ]
+      },
+      {
+        "id": "African-Languages-Lab/all-lab-speech-raw-v2",
+        "url": "https://huggingface.co/datasets/African-Languages-Lab/all-lab-speech-raw-v2",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "ffatty/plaintext-wikipedia-full-nigerian-pidgin",
+        "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-nigerian-pidgin",
+        "license": "cc-by-sa-4.0",
+        "languages": [
+          "pcm"
+        ]
+      },
+      {
+        "id": "ketanmore/LLaVA-Instruct-150K-13-African-Languages",
+        "url": "https://huggingface.co/datasets/ketanmore/LLaVA-Instruct-150K-13-African-Languages",
+        "license": "cc-by-nc-4.0",
+        "languages": [
+          "am",
+          "ha",
+          "ln",
+          "st",
+          "zu",
+          "ny",
+          "kam",
+          "ary",
+          "sw",
+          "arz",
+          "kg",
+          "pcm",
+          "umb"
+        ]
+      },
+      {
+        "id": "HausaNLP/afrisenti-lid-data",
+        "url": "https://huggingface.co/datasets/HausaNLP/afrisenti-lid-data",
+        "license": "cc-by-nc-sa-4.0",
+        "languages": [
+          "amh",
+          "arq",
+          "ary",
+          "hau",
+          "ibo",
+          "kin",
+          "pcm",
+          "por",
+          "swa",
+          "tso",
+          "twi",
+          "yor"
+        ]
+      },
+      {
+        "id": "African-Languages-Lab/baoule-asr",
+        "url": "https://huggingface.co/datasets/African-Languages-Lab/baoule-asr",
+        "license": "cc-by-4.0",
+        "languages": [
+          "bci"
+        ]
+      },
+      {
+        "id": "African-Languages-Lab/fon-asr",
+        "url": "https://huggingface.co/datasets/African-Languages-Lab/fon-asr",
+        "license": "cc-by-4.0",
+        "languages": [
+          "fon"
+        ]
+      },
+      {
+        "id": "EYEDOL/naija-voices-hausa-split_0-0",
+        "url": "https://huggingface.co/datasets/EYEDOL/naija-voices-hausa-split_0-0",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "African-Languages-Lab/gun-asr",
+        "url": "https://huggingface.co/datasets/African-Languages-Lab/gun-asr",
+        "license": "cc-by-4.0",
+        "languages": [
+          "guw"
+        ]
+      },
+      {
+        "id": "Anyibaba/Igbo_Proverbs_Sample_V1",
+        "url": "https://huggingface.co/datasets/Anyibaba/Igbo_Proverbs_Sample_V1",
+        "license": "cc-by-4.0",
+        "languages": "ig"
+      },
+      {
+        "id": "EYEDOL/naija-voices-hausa-split_0-1",
+        "url": "https://huggingface.co/datasets/EYEDOL/naija-voices-hausa-split_0-1",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "labari-voice/nigerian-pidgin-speech",
+        "url": "https://huggingface.co/datasets/labari-voice/nigerian-pidgin-speech",
+        "license": "other",
+        "languages": [
+          "pcm"
+        ]
+      },
+      {
+        "id": "HYUKI5/masakhane__masakhanews",
+        "url": "https://huggingface.co/datasets/HYUKI5/masakhane__masakhanews",
+        "license": [
+          "afl-3.0"
+        ],
+        "languages": [
+          "am",
+          "en",
+          "fr",
+          "ha",
+          "ig",
+          "ln",
+          "lg",
+          "om",
+          "pcm",
+          "rn",
+          "sn",
+          "so",
+          "sw",
+          "ti",
+          "xh",
+          "yo"
+        ]
+      },
+      {
+        "id": "Britzzy/nigerian-pidgin-evaluation",
+        "url": "https://huggingface.co/datasets/Britzzy/nigerian-pidgin-evaluation",
+        "license": "cc-by-4.0",
+        "languages": [
+          "pcm",
+          "en"
+        ]
+      },
+      {
+        "id": "ALIPHATIC/nigerian-pidgin-blindspot",
+        "url": "https://huggingface.co/datasets/ALIPHATIC/nigerian-pidgin-blindspot",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "Aletheia-ng/TinyStories_yoruba",
+        "url": "https://huggingface.co/datasets/Aletheia-ng/TinyStories_yoruba",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "Ekobwoy/nigerian-pidgin-biology-evaluation",
+        "url": "https://huggingface.co/datasets/Ekobwoy/nigerian-pidgin-biology-evaluation",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "Seniorprfect/nigerian-pidgin-blindspot-eval",
+        "url": "https://huggingface.co/datasets/Seniorprfect/nigerian-pidgin-blindspot-eval",
+        "license": "UNKNOWN",
+        "languages": []
+      },
+      {
+        "id": "michsethowusu/igbo-ganda_sentence-pairs",
+        "url": "https://huggingface.co/datasets/michsethowusu/igbo-ganda_sentence-pairs",
+        "license": "UNKNOWN",
+        "languages": []
       }
     ]
   },
   "news": {
     "bbc_igbo": {
       "output": "corpus/manifests/bbc_igbo.jsonl",
-      "new_urls": 8
+      "new_urls": 26
     }
   }
 }
